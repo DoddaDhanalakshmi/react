@@ -7,13 +7,12 @@ import Customcurosel from './components/Customcorosel.jsx';
 import { Customspinner } from './components/Customspinner.jsx';
 import DisplayProduct from './components/fetching.jsx';
 import 'bootstrap/dist/css/bootstrap.min.css';
+import Counter from './components/counter.jsx';
 
 createRoot(document.getElementById('root')).render(
  <StrictMode>
-   <Customnavbar/>
-   <Customcurosel/>
-   {/* {true?<DisplayProduct/>:<Customspinner/>} */}
-   <Customspinner/>
-   <DisplayProduct/>
+  <Counter/>
+
+   
   </StrictMode>
 )
