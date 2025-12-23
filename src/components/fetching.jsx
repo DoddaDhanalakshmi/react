@@ -6,16 +6,14 @@ await fetch("https://fakestoreapi.com/products?limit=10")
 console.log(data)
 function DisplayProduct(){
    return(
-    <div className="cardcontainer">
-        {data.map((each)=>
-        <div>
-            <Customcard item={each}/>
-             {/* <img src={each.image} alt="" width="100px" />
-            <h4>{each.title}</h4>
-            <p>{each.description}</p> */}
-            
-        </div>
-       ) }
+    <div style={{display:"flex"}}>
+     <div>jbrhfhih</div>
+     <div>jbrhfhih</div>
+     <div>jbrhfhih</div>
+     <div>jbrhfhih</div>
+     <div>jbrhfhih</div>
+     <div>jbrhfhih</div>
+
     </div>
    )
 }
